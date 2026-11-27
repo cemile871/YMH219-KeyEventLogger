@@ -1,106 +1,68 @@
-##### \# YMH219 - Key Event Logger
+# ⌨️ Key Event Logger
 
-##### 
+> YMH219 — Nesne Tabanlı Programlama Uygulama Ödevi
 
-##### \## Proje Açıklaması
+## 📖 Proje Açıklaması
 
-##### 
+C# ve Windows Forms kullanılarak geliştirilen eğitsel bir klavye olayları kayıt uygulamasıdır. Kullanıcının uygulama penceresinde bastığı tuşları tarih ve saat bilgisiyle birlikte gösterir.
 
-##### Nesne Tabanlı Programlama dersi kapsamında C# ve Windows Forms kullanılarak geliştirilen eğitsel klavye olayları kayıt uygulamasıdır.
+## 🛠️ Kullanılan Teknolojiler
 
-##### 
+| Teknoloji | Kullanım Amacı |
+|---|---|
+| C# | Programlama dili |
+| .NET | Uygulama altyapısı |
+| Windows Forms | Kullanıcı arayüzü |
+| KeyDown / KeyUp | Klavye olayları |
+| Visual Studio | Geliştirme ortamı |
+| Git / GitHub | Sürüm kontrolü |
 
-##### \## Kullanılan Teknolojiler
+## ✨ Uygulamanın Özellikleri
 
-##### 
+- Basılan tuşların algılanması
+- Tuş adı ve zaman bilgisinin gösterilmesi
+- Kayıt başlatma ve durdurma
+- Kayıt listesini temizleme
+- Kayıtları TXT dosyasına kaydetme
+- Aktif kayıt durumunun gösterilmesi
 
-##### \- C#
+## 🚀 Kurulum ve Çalıştırma
 
-##### \- .NET
+1. GitHub üzerinden projeyi indirin.
+2. Çözüm dosyasını Visual Studio ile açın.
+3. F5 tuşuna basarak uygulamayı çalıştırın.
+4. Başlat butonuna basarak kayıt işlemini başlatın.
 
-##### \- Windows Forms
+## 📸 Ekran Görüntüleri
 
-##### \- Visual Studio
+### Aktif Kayıt Ekranı
 
-##### \- Git ve GitHub
+![Aktif Kayıt](screenshots/kayit.png)
 
-##### 
+### Kayıt Durduruldu
 
-##### \## Uygulamanın Özellikleri
+![Kayıt Durduruldu](screenshots/durduruldu.png)
 
-##### 
+## 🔒 Güvenlik ve Bilinen Sınırlamalar
 
-##### \- Klavye olaylarının algılanması
+- Uygulama yalnızca kendi penceresi aktifken tuş olaylarını algılar.
+- Arka planda gizli kayıt yapmaz.
+- Diğer uygulamalardan veri toplamaz.
+- Kayıtları ağ üzerinden göndermez.
+- Yalnızca eğitim amacıyla geliştirilmiştir.
 
-##### \- Tuş adı ve zaman bilgisinin gösterilmesi
+## 📌 Geliştirme Notları
 
-##### \- Kayıt başlatma ve durdurma
+Gelecekte toplam tuş sayısı, tuş istatistikleri ve tarih aralığına göre filtreleme özellikleri eklenebilir.
 
-##### \- Kayıtları temizleme
+## 👩‍💻 Öğrenci Bilgileri
 
-##### \- Kayıtları TXT dosyasına kaydetme
+| Bilgi | Açıklama |
+|---|---|
+| Ad Soyad | CEMİLE AKAY |
+| Öğrenci No | 250541099 |
+| Ders | YMH219 - Nesne Tabanlı Programlama |
 
-##### \- Aktif kayıt durumunun gösterilmesi
+---
 
-##### 
-
-##### \## Kurulum ve Çalıştırma
-
-##### 
-
-##### 1\. GitHub üzerinden projeyi indirin.
-
-##### 2\. Çözüm dosyasını Visual Studio ile açın.
-
-##### 3\. F5 tuşuna basarak uygulamayı çalıştırın.
-
-##### 4\. Başlat butonuna basarak kayıt işlemini başlatın.
-
-##### 
-
-##### \## Ekran Görüntüleri
-
-##### 
-
-##### \### Aktif Kayıt
-
-##### 
-
-##### !\[Aktif Kayıt](screenshots/kayit.png)
-
-##### 
-
-##### \### Kayıt Durduruldu
-
-##### 
-
-##### !\[Kayıt Durduruldu](screenshots/durduruldu.png)
-
-##### 
-
-##### \## Bilinen Sınırlamalar ve Güvenlik
-
-##### 
-
-##### \- Uygulama yalnızca kendi penceresi aktifken tuş olaylarını algılar.
-
-##### \- Arka planda kayıt yapmaz.
-
-##### \- Diğer uygulamalardan veri toplamaz.
-
-##### \- Kayıtları internet üzerinden göndermez.
-
-##### \- Eğitim amacıyla geliştirilmiştir.
-
-##### 
-
-##### \## Öğrenci Bilgileri
-
-##### 
-
-##### \- Ad Soyad: CEMİLE AKAY
-
-##### \- Öğrenci No: 250541099
-
-##### \- Ders: YMH219 Nesne Tabanlı Programlama
-
+Nesne Tabanlı Programlama dersi kapsamında eğitim amacıyla geliştirilmiştir.
